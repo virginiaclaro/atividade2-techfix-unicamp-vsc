@@ -85,6 +85,24 @@ diretamente no código-fonte.
 
 O arquivo .env não deve ser publicado no GitHub.
 
+
+## Testes e publicação
+
+O aplicativo do gerente foi publicado no Streamlit
+Community Cloud e testado com sucesso.
+
+O aplicativo do atendente foi desenvolvido em Gradio
+e testado localmente no computador e no celular,
+por meio da rede Wi-Fi.
+
+A configuração share=True foi implementada,
+conforme solicitado na atividade. Entretanto,
+o serviço do Gradio não conseguiu gerar o link
+público temporário durante os testes.
+
+As evidências de funcionamento estão disponíveis
+na pasta evidencias/.
+
 ## Contexto acadêmico
 
 UNICAMP — Pós-Graduação em Data Science
